@@ -1,0 +1,38 @@
+body{
+    background-color: rgb(177, 220, 220);
+    margin: 10px;
+    padding: 10px;
+    font-size: 30px;
+    a{
+        text-decoration: none;
+        color: rgb(59, 90, 152);
+        
+    }
+    a:hover{
+        color: rgb(15, 33, 33);
+    }
+    img{
+        width: 5%;
+        height: 20%;
+    }
+    .container_img{
+        display: flex;
+        
+    }
+
+    #container1, #container2, #container3, #container4{
+        margin: 15px;
+        border: solid , 5px, rgb(22, 50, 55);
+        border-radius: 10px;
+        background-color: rgb(72, 72, 121);
+    }
+   hr{
+    border: solid, 5px, rgb(77, 13, 13);
+    margin-left: -20px;
+    margin-right: -20px; 
+    
+   }
+   .title_img{
+    width: 50%;
+   }
+}
